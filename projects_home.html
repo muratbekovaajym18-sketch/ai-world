@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Менің жобаларым</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0b1020;--panel:#151d33;--text:#f5f7ff;--muted:#aab5d1;--accent:#8b7cff;--accent2:#53d6c5}
+body{min-height:100vh;font-family:Inter,Arial,sans-serif;color:var(--text);background:radial-gradient(ellipse at top left,#242b58 0%,transparent 48%),linear-gradient(145deg,#080c18,#111a2c 60%,#191631)}
+header{text-align:center;padding:72px 20px 36px}
+.kicker{display:inline-block;padding:8px 14px;border:1px solid #454c78;border-radius:30px;color:#c9c8ff;background:#ffffff08;margin-bottom:20px;font-size:14px}
+h1{font-size:clamp(32px,5vw,54px);letter-spacing:-1px;margin-bottom:15px}
+header p{color:var(--muted);font-size:17px;line-height:1.65;max-width:680px;margin:auto}
+main{max-width:1100px;margin:auto;padding:25px 22px 65px}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{position:relative;overflow:hidden;background:linear-gradient(150deg,#ffffff10,#ffffff04);border:1px solid #ffffff19;border-radius:24px;padding:27px;box-shadow:0 18px 45px #0002;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:#8b7cff88}
+.card:before{content:"";position:absolute;width:150px;height:150px;right:-65px;top:-70px;border-radius:50%;background:var(--glow);filter:blur(35px);opacity:.25}
+.icon{width:62px;height:62px;border-radius:18px;display:grid;place-items:center;font-size:30px;background:#ffffff10;margin-bottom:22px}
+.number{font-size:12px;letter-spacing:1.5px;color:var(--accent2);font-weight:700;margin-bottom:9px}
+h2{font-size:23px;margin-bottom:11px}
+.card p{color:var(--muted);line-height:1.65;min-height:75px}
+a.button{display:block;text-decoration:none;text-align:center;margin-top:22px;padding:14px 16px;border-radius:13px;color:white;font-weight:700;background:linear-gradient(100deg,#7566f5,#a26cff);transition:filter .2s}
+a.button:hover{filter:brightness(1.12)}
+.card:nth-child(2) a.button{background:linear-gradient(100deg,#168caa,#46c7bb)}
+.card:nth-child(3) a.button{background:linear-gradient(100deg,#bb6b39,#edaa55)}
+footer{text-align:center;color:#8994b3;padding:0 20px 30px;font-size:14px}
+@media(max-width:520px){header{padding-top:50px}.card p{min-height:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">✨ PROJECT PORTFOLIO</div>
+  <h1>Менің жобаларым</h1>
+  <p>Қош келдіңіз! Төменнен жобаны таңдап, сайтты ашыңыз.</p>
+</header>
+<main>
+  <section class="projects">
+    <article class="card" style="--glow:#8b7cff">
+      <div class="icon">🌐</div>
+      <div class="number">PROJECT 01</div>
+      <h2>1-жоба · Lexi AI</h2>
+      <p>Ағылшын тілін үйренуге арналған AI платформасы: чат, сөздік, деңгейлер және аударма.</p>
+      <a class="button" href="https://muratbekovaayjm18-sketch.github.io/ai-world/" target="_blank" rel="noopener">Сайтты ашу ↗</a>
+    </article>
+    <article class="card" style="--glow:#53d6c5">
+      <div class="icon">💻</div>
+      <div class="number">PROJECT 02</div>
+      <h2>2-жоба</h2>
+      <p>Екінші жобаңызды осы карточкаға қосыңыз. Сипаттамасы мен сілтемесін өзгертуге болады.</p>
+      <a class="button" href="project2/">Сайтты ашу ↗</a>
+    </article>
+    <article class="card" style="--glow:#ffb15c">
+      <div class="icon">🎨</div>
+      <div class="number">PROJECT 03</div>
+      <h2>3-жоба</h2>
+      <p>Үшінші жобаңызға арналған орын. Жаңа сайт дайын болғанда осы жерден ашылады.</p>
+      <a class="button" href="project3/">Сайтты ашу ↗</a>
+    </article>
+  </section>
+</main>
+<footer>© 2026 · Менің жобаларым</footer>
+</body>
+</html>
